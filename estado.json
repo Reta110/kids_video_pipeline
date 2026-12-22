@@ -1,0 +1,52 @@
+{
+  "canciones": {
+    "¡Un, dos, tres! ¡Las vocales!.wav": {
+      "status": "completado",
+      "output": "output/¡Un, dos, tres! ¡Las vocales!.mp4",
+      "duration_sec": 113.22,
+      "scenes_count": 19,
+      "segments_count": 31,
+      "processed_at": "2026-12-18T05:16:54.835458+00:00"
+    },
+    "¡Un, dos, tres! ¡Las vocaless!.wav": {
+      "status": "completado",
+      "output": "output/¡Un, dos, tres! ¡Las vocaless!.mp4",
+      "duration_sec": 113.22,
+      "scenes_count": 19,
+      "segments_count": 31,
+      "processed_at": "2026-12-18T05:20:52.084035+00:00"
+    },
+    "¡Un, dos, tres! ¡Las vocalesss.wav": {
+      "status": "completado",
+      "output": "output/¡Un, dos, tres! ¡Las vocalesss/¡Un, dos, tres! ¡Las vocalesss.mp4",
+      "duration_sec": 113.22,
+      "scenes_count": 21,
+      "segments_count": 28,
+      "processed_at": "2026-12-18T16:46:40.623781+00:00"
+    },
+    "_¡Un, dos, tres! ¡Las vocales!.wav": {
+      "status": "completado",
+      "output": "output/_¡Un, dos, tres! ¡Las vocales!/_¡Un, dos, tres! ¡Las vocales!.mp4",
+      "theme": "Aventura de las Vocales",
+      "duration_sec": 113.22,
+      "scenes_count": 19,
+      "segments_count": 8,
+      "processed_at": "2026-12-21T16:32:01.469048+00:00"
+    },
+    "!Fiesta en el granero!": {
+      "status": "completado",
+      "folder": "canciones/!Fiesta en el granero!",
+      "audio": "canciones/!Fiesta en el granero!/!Fiesta en el granero!.wav",
+      "output": "output/!Fiesta en el granero!/!Fiesta en el granero!.mp4",
+      "clean_output": "output/!Fiesta en el granero!/!Fiesta en el granero!_clean.mp4",
+      "subtitles": "output/!Fiesta en el granero!/!Fiesta en el granero!.ass",
+      "theme": "Granja Alegre",
+      "duration_sec": 139.6,
+      "scenes_count": 21,
+      "segments_count": 9,
+      "processed_at": "2026-12-22T00:41:05.634875+00:00",
+      "cover": "canciones/!Fiesta en el granero!/fiesta en el granero.png"
+    }
+  },
+  "ultima_actualizacion": "2026-12-22T00:41:05.635473+00:00"
+}
